@@ -91,7 +91,8 @@ dev_dependencies:
 flutter_launcher_icons:
     android: true
     ios: true
-    image_path: 'assets/image/logo.png'
+    remove_alpha_ios: true
+    image_path: 'assets/image/luncher-icon.png'
 
 
 flutter:
