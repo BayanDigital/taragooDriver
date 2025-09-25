@@ -2,6 +2,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:ride_sharing_user_app/features/html/domain/html_enum_types.dart';
+import 'package:ride_sharing_user_app/features/location/screens/access_location_screen.dart';
 import 'package:ride_sharing_user_app/features/profile/controllers/profile_controller.dart';
 import 'package:ride_sharing_user_app/features/profile/screens/vehicle_screen.dart' hide ProfileScreen;
 import 'package:ride_sharing_user_app/features/refer_and_earn/screens/refer_and_earn_screen.dart';
@@ -75,7 +76,9 @@ class _ProfileMenuScreenState extends State<ProfileMenuScreen> {
           ProfileMenuItem(icon: Images.leaderBoardIcon, title: 'add_withdraw_info',
             onTap: ()=> Get.to(()=> const PaymentInfoScreen()),
           ),
-
+          ProfileMenuItem(icon: Images.ongoingMarkerIcon, title: 'AccessLocation',
+            onTap: ()=> Get.to(()=> const AccessLocationScreen()),
+          ),
           ProfileMenuItem(icon: Images.helpAndSupportIcon, title: 'help_and_support',
             onTap: ()=> Get.to(()=> const HelpAndSupportScreen()),
           ),

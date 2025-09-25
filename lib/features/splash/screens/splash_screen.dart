@@ -111,7 +111,8 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
         }
 
         if(Get.find<AuthController>().getZoneId() == ''){
-          Get.offAll(()=> const AccessLocationScreen());
+          Get.offAll(()=> const DashboardScreen());
+          //AccessLocationScreen
         }else{
           Get.find<AuthController>().updateToken();
           Future.delayed(const Duration(seconds: 3), () {

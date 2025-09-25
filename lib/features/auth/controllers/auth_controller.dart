@@ -291,7 +291,8 @@ class AuthController extends GetxController implements GetxService {
     Get.find<ProfileController>().getProfileInfo().then((value){
       if(value.statusCode == 200){
         if(Get.find<AuthController>().getZoneId() == ''){
-          Get.offAll(()=> const AccessLocationScreen());
+          Get.offAll(()=> const DashboardScreen());
+          //Accses
         }else{
           Get.offAll(()=> const DashboardScreen());
         }

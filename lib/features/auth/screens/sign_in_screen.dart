@@ -48,9 +48,6 @@ class _SignInScreenState extends State<SignInScreen> {
 
     super.initState();
   }
-
-
-
   @override
   Widget build(BuildContext context) {
     return PopScope(canPop: false,
