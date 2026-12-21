@@ -57,7 +57,7 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                     TextFieldWidget(
                     hintText: 'password_hint'.tr,
                     inputType: TextInputType.text,
-                    prefixIcon: Images.lock,
+                        prefixIcon: Icons.lock_outline_sharp,
                     isPassword: true,
                     controller: oldPasswordController,
                     focusNode: oldPasswordFocus,
@@ -69,7 +69,7 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                   TextFieldWidget(
                     hintText: 'password_hint'.tr,
                     inputType: TextInputType.text,
-                    prefixIcon: Images.lock,
+                    prefixIcon: Icons.lock_outline_sharp,
                     isPassword: true,
                     controller: passwordController,
                     focusNode: passwordFocusNode,
@@ -81,7 +81,7 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                   TextFieldWidget(
                     hintText: '•••••••••••',
                     inputType: TextInputType.text,
-                    prefixIcon: Images.lock,
+                      prefixIcon: Icons.lock_outline_sharp,
                     controller: confirmPasswordController,
                     focusNode: confirmPasswordFocusNode,
                     inputAction: TextInputAction.done,

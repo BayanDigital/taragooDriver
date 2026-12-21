@@ -67,7 +67,8 @@ class _BankInfoEditScreenState extends State<BankInfoEditScreen> {
                       nextFocus: _bankNameFocus,
                       hintText:  'enter_account_name'.tr,
                       controller: _accountNameController,
-                      prefixIcon: Images.userIcon,
+                                 prefixIcon: Icons.person_3_outlined,
+
                       inputAction: TextInputAction.next,
                     ),
 
@@ -84,7 +85,7 @@ class _BankInfoEditScreenState extends State<BankInfoEditScreen> {
                       nextFocus: _branchNameFocus,
                       hintText: 'enter_bank_name'.tr,
                       controller: _bankNameController,
-                      prefixIcon: Images.bankIcon,
+                      prefixIcon: Icons.food_bank_outlined,
                       inputAction: TextInputAction.next,
                     ),
                      const SizedBox(height: Dimensions.paddingSizeDefault),
@@ -100,7 +101,7 @@ class _BankInfoEditScreenState extends State<BankInfoEditScreen> {
                       nextFocus: _accountNumberFocus,
                       hintText:  "enter_branch_name".tr,
                       controller: _branchNameController,
-                      prefixIcon: Images.branchNameIcon,
+                      prefixIcon:Icons.branding_watermark_outlined,
                       inputAction: TextInputAction.next,
                     ),
 
@@ -116,7 +117,7 @@ class _BankInfoEditScreenState extends State<BankInfoEditScreen> {
                       inputType: TextInputType.text,
                       focusNode: _accountNumberFocus,
                       hintText:  "enter_acc_number".tr,
-                      prefixIcon: Images.accNumberIcon,
+                      prefixIcon: Icons.confirmation_num,
                       controller: _accountNumberController,
                       inputAction: TextInputAction.done,
 

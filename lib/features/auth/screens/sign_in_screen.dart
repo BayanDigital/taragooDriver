@@ -103,7 +103,7 @@ class _SignInScreenState extends State<SignInScreen> {
 
                           hintText: 'password'.tr,
                           inputType: TextInputType.text,
-                          prefixIcon: Images.lock,
+                          prefixIcon: Icons.lock,
                           inputAction: TextInputAction.done,
                           focusNode: passwordNode,
                           prefixHeight: 70,
@@ -177,7 +177,7 @@ class _SignInScreenState extends State<SignInScreen> {
                             }else{
                               authController.login(authController.countryDialCode,phone, password);
                             }
-                          }, radius: 10,
+                          },
                         ),
 
                           Row(children: [
@@ -193,10 +193,10 @@ class _SignInScreenState extends State<SignInScreen> {
                         ButtonWidget(
                           showBorder: true,
                           borderWidth: 1,
+
                           transparent: true,
                           buttonText: 'otp_login'.tr,
                           onPressed: () => Get.to(() => const OtpLoginScreen(fromSignIn: true)),
-                          radius: 10,
                         ),
                         const SizedBox(height: Dimensions.paddingSizeDefault),
 
@@ -214,6 +214,7 @@ class _SignInScreenState extends State<SignInScreen> {
                           TextButton(
                             onPressed: () =>  Get.to(()=> const SignUpScreen()),
                             style: TextButton.styleFrom(
+
                               padding: EdgeInsets.zero, minimumSize: const Size(50,30),
                               tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                             ),

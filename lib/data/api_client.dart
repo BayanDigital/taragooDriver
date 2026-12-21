@@ -163,10 +163,10 @@ class ApiClient extends GetxService {
       List<MultipartBody>? multipartBody,
       {Map<String, String>? headers,List<MultipartDocument>? documents}) async {
 
-      if(kDebugMode){
-        print('====> API Call: $uri\nHeader: $_mainHeaders');
-        print('====> API Body: $body with ${multipartBody?.length} picture with ${documents?.length} Document');
-      }
+    if(kDebugMode){
+      print('====> API Call: $uri\nHeader: $_mainHeaders');
+      print('====> API Body: $body with ${multipartBody?.length} picture with ${documents?.length} Document');
+    }
 
     int i = 0;
     http.MultipartRequest request = http.MultipartRequest('POST', Uri.parse(appBaseUrl+uri!));
@@ -232,7 +232,7 @@ class ApiClient extends GetxService {
     dynamic body;
     try {
       body = jsonDecode(response.body);
-    // ignore: empty_catches
+      // ignore: empty_catches
     }catch(e) {}
     Response localResponse = Response(
       body: body ?? response.body, bodyString: response.body.toString(),

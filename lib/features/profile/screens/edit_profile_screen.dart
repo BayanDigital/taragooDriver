@@ -227,7 +227,7 @@ class ProfileEditScreenState extends State<ProfileEditScreen>  with TickerProvid
                   hintText: 'first_name'.tr,
                   inputType: TextInputType.name,
                   capitalization: TextCapitalization.words,
-                  prefixIcon: Images.person,
+                  prefixIcon: Icons.person_3_outlined,
                   controller: firstNameController,
                   focusNode: firstNameFocus,
                   nextFocus: lastNameFocus,
@@ -240,7 +240,7 @@ class ProfileEditScreenState extends State<ProfileEditScreen>  with TickerProvid
                 TextFieldWidget(
                   hintText: 'last_name'.tr,
                   inputType: TextInputType.name,
-                  prefixIcon: Images.person,
+                  prefixIcon: Icons.person_3_outlined,
                   controller: lastNameController,
                   focusNode: lastNameFocus,
                   nextFocus: emailFocus,
@@ -287,7 +287,7 @@ class ProfileEditScreenState extends State<ProfileEditScreen>  with TickerProvid
                 TextFieldWidget(
                   hintText: 'email'.tr,
                   inputType: TextInputType.emailAddress,
-                  prefixIcon: Images.email,
+                  prefixIcon: Icons.email_outlined,
                   controller: emailController,
                   focusNode: emailFocus,
                   inputAction: TextInputAction.done,
@@ -321,7 +321,7 @@ class ProfileEditScreenState extends State<ProfileEditScreen>  with TickerProvid
                 TextFieldWidget(
                   hintText: 'identification_number'.tr,
                   inputType: TextInputType.text,
-                  prefixIcon: Images.identity,
+                  prefixIcon:Icons.perm_identity_outlined,
                   controller: identityNumberController,
                   focusNode: authController.identityNumberNode,
                   inputAction: TextInputAction.done,

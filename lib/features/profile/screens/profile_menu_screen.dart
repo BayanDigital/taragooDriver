@@ -76,9 +76,7 @@ class _ProfileMenuScreenState extends State<ProfileMenuScreen> {
           ProfileMenuItem(icon: Images.leaderBoardIcon, title: 'add_withdraw_info',
             onTap: ()=> Get.to(()=> const PaymentInfoScreen()),
           ),
-          ProfileMenuItem(icon: Images.ongoingMarkerIcon, title: 'AccessLocation',
-            onTap: ()=> Get.to(()=> const AccessLocationScreen()),
-          ),
+
           ProfileMenuItem(icon: Images.helpAndSupportIcon, title: 'help_and_support',
             onTap: ()=> Get.to(()=> const HelpAndSupportScreen()),
           ),

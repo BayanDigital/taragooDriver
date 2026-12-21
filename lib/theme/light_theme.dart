@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:ride_sharing_user_app/util/app_constants.dart';
-
+import 'package:flutter/cupertino.dart';
 ThemeData lightTheme = ThemeData(
-  primaryColor: const Color(0xFF2ECC71),
+  primaryColor: const Color(0xFF4632B7),
   primaryColorDark: const Color(0xFF007B6C),
   disabledColor: const Color(0xFFBABFC4),
   dialogBackgroundColor: const Color(0xFFEEEEEE),

@@ -96,7 +96,7 @@ class AdditionalSignUpScreen2 extends StatelessWidget {
                         TextFieldWidget(
                           hintText: 'email'.tr,
                           inputType: TextInputType.emailAddress,
-                          prefixIcon: Images.email,
+                          prefixIcon: Icons.email_outlined,
                           controller: authController.emailController,
                           focusNode: authController.emailNode,
                           nextFocus: authController.addressNode,
@@ -110,7 +110,7 @@ class AdditionalSignUpScreen2 extends StatelessWidget {
                           hintText: 'address'.tr,
                           capitalization: TextCapitalization.words,
                           inputType: TextInputType.text,
-                          prefixIcon: Images.location,
+                          prefixIcon: Icons.pin_drop_outlined,
                           controller: authController.addressController,
                           focusNode: authController.addressNode,
                           nextFocus: authController.identityNumberNode,
@@ -148,7 +148,7 @@ class AdditionalSignUpScreen2 extends StatelessWidget {
                         TextFieldWidget(
                           hintText: 'identification_number'.tr,
                           inputType: TextInputType.text,
-                          prefixIcon: Images.identity,
+                          prefixIcon: Icons.perm_identity_outlined,
                           controller: authController.identityNumberController,
                           focusNode: authController.identityNumberNode,
                           inputAction: TextInputAction.done,
@@ -366,7 +366,7 @@ class AdditionalSignUpScreen2 extends StatelessWidget {
                                 );
                                 authController.register(authController.countryDialCode, signUpBody);
                               }
-                            }, radius: 10),
+                            }, ),
         
                         const SizedBox(height: Dimensions.paddingSizeDefault,),
                       ],

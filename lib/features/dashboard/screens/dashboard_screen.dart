@@ -166,7 +166,7 @@ class CustomMenuItem extends StatelessWidget {
             height: 3,
             width: 25,
             decoration: BoxDecoration(
-              color: isSelected ? Colors.green : Colors.transparent,
+              color: isSelected ? Theme.of(context).primaryColor: Colors.transparent,
               borderRadius: BorderRadius.circular(2),
             ),
           ),
@@ -176,7 +176,7 @@ class CustomMenuItem extends StatelessWidget {
             isSelected ? activeIcon : inActiveIcon,
             width: Dimensions.menuIconSize,
             height: Dimensions.menuIconSize,
-            color: isSelected ? Colors.green : Colors.grey,
+            color: isSelected ?Theme.of(context).primaryColor: Colors.grey,
           ),
           const SizedBox(height: 4),
 
@@ -186,7 +186,7 @@ class CustomMenuItem extends StatelessWidget {
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
             style: textRegular.copyWith(
-              color: isSelected ? Colors.green : Colors.grey,
+              color: isSelected ? Theme.of(context).primaryColor: Colors.grey,
               fontSize: Dimensions.fontSizeSmall,
             ),
           ),

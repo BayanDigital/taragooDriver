@@ -64,6 +64,6 @@ class DefaultFirebaseOptions {
     projectId: 'like-422e4',
     storageBucket: 'like-422e4.firebasestorage.app',
     iosClientId: '390796750653-70jke79tam9lsnijnrq05sqicabi686p.apps.googleusercontent.com',
-    iosBundleId: 'com.bayain.LikeDriver',
+    iosBundleId: 'com.bayain.TaraagoDriver' ,
   );
 }

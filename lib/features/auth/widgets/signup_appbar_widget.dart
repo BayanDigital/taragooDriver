@@ -31,7 +31,11 @@ class SignUpAppbarWidget extends StatelessWidget {
         Row(children: [
           enableBackButton ?
           InkWell(
-            onTap: ()=> Get.back(),
+            onTap: () {
+              if (Navigator.of(context).canPop()) {
+                Navigator.of(context).pop();
+              }
+            },
             child: Padding(
               padding: const EdgeInsets.all(Dimensions.paddingSizeExtraSmall),
               child: Icon(Icons.arrow_back_ios,color: Theme.of(context).primaryColor,),

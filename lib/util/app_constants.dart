@@ -3,8 +3,8 @@ import 'package:ride_sharing_user_app/localization/language_model.dart';
 import 'package:ride_sharing_user_app/util/images.dart';
 
 class AppConstants {
-  static const String appName = 'LikeDriver';
-  static const String baseUrl = 'http://liketaxi.yoofiy.com';
+  static const String appName = 'TaraagoDriver';
+  static const String baseUrl = 'https://tarago.sa';
   static const String polylineMapKey = 'YOUR_MAP_KEY_HERE';
   static const double appVersion = 2.4;   /// Flutter SDK 3.29.2
   static const String configUri = '/api/driver/configuration';

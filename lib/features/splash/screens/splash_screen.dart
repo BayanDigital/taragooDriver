@@ -98,57 +98,37 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
 
 
   void _route() async {
-    bool isSuccess = await Get.find<SplashController>().getConfigData();
+    debugPrint('========== SPLASH ROUTE START ==========');
+
+    bool isSuccess =
+    await Get.find<SplashController>().getConfigData();
+
+    debugPrint('CONFIG SUCCESS: $isSuccess');
+
+    debugPrint(
+      'CONFIG DATA: ${Get.find<SplashController>().config != null}',
+    );
+
+    debugPrint(
+      'ZONE ID: ${Get.find<AuthController>().getZoneId()}',
+    );
+
+    debugPrint(
+      'USER TOKEN: ${Get.find<AuthController>().getUserToken().isNotEmpty}',
+    );
+
     if (isSuccess) {
+      debugPrint('CONFIG LOADED SUCCESSFULLY');
 
-      if(_isForceUpdate(Get.find<SplashController>().config)) {
-        Get.offAll(()=> const AppVersionWarningScreen());
+      if (Get.find<AuthController>().getZoneId() == '') {
+        debugPrint('NAVIGATING TO ACCESS LOCATION');
 
-      }else {
-        FirebaseHelper().subscribeFirebaseTopic();
-        if(Get.find<AuthController>().getUserToken().isNotEmpty){
-          PusherHelper.initializePusher();
-        }
-
-        if(Get.find<AuthController>().getZoneId() == ''){
-          Get.offAll(()=> const DashboardScreen());
-          //AccessLocationScreen
-        }else{
-          Get.find<AuthController>().updateToken();
-          Future.delayed(const Duration(seconds: 3), () {
-            if(Get.find<AuthController>().isLoggedIn()){
-              Get.find<OutOfZoneController>().getZoneList();
-              Get.find<ProfileController>().getProfileInfo().then((value){
-                if(value.statusCode ==200){
-                  Get.find<LocationController>().getCurrentLocation().then((value){
-                    if(widget.notificationData != null){
-                      NotificationHelper.notificationToRoute(widget.notificationData!, formSplash: true, userName: widget.userName);
-                    }else{
-                      Get.offAll(()=> const DashboardScreen());
-                    }
-
-                  });
-                  PusherHelper().driverTripRequestSubscribe(value.body['data']['id']);
-                }
-              });
-
-
-            }else{
-              if(Get.find<SplashController>().config!.maintenanceMode != null &&
-                  Get.find<SplashController>().config!.maintenanceMode!.maintenanceStatus == 1 &&
-                  Get.find<SplashController>().config!.maintenanceMode!.selectedMaintenanceSystem!.driverApp == 1
-              ){
-                Get.offAll(() => const MaintenanceScreen());
-              }else{
-                Get.offAll(()=> const SignInScreen());
-              }
-            }
-          });
-        }
+        Get.offAll(() => const AccessLocationScreen());
       }
+    } else {
+      debugPrint('CONFIG FAILED - STAYING ON SPLASH');
     }
   }
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -157,15 +137,7 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
           return GetBuilder<LocationController>(builder: (locationController) {
             return Stack(children: [
               Container(
-                decoration: BoxDecoration(   gradient: LinearGradient(
-                  colors: [
-                    Color(0xFFE0E0E0),
-                    Color(0xB22ECC71),
-                  ],
-                  stops: [0.0, 1.0],
-                  begin: Alignment.topCenter,
-                  end: Alignment.bottomCenter,
-                ),),
+
                 alignment: Alignment.bottomCenter,
                 child: Center(
                   child: Opacity(opacity: _animation.value,

@@ -9,7 +9,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:390796750653:android:41e1676cc744cd54841f54",
         "android_client_info": {
-          "package_name": "com.bayain.LikeDriver"
+          "package_name": "com.bayain.TaraagoDriver"
         }
       },
       "oauth_client": [
@@ -34,7 +34,7 @@
               "client_id": "390796750653-gotrkdml62ffp5qhj33d768gvbhat5pt.apps.googleusercontent.com",
               "client_type": 2,
               "ios_info": {
-                "bundle_id": "com.bayain.LikeUser"
+                "bundle_id": "com.bayain.TaraagoDriver"
               }
             }
           ]
@@ -45,7 +45,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:390796750653:android:84cfa25d3c4de3c6841f54",
         "android_client_info": {
-          "package_name": "com.bayain.LikeUser"
+          "package_name": "com.bayain.TaraagoDriver"
         }
       },
       "oauth_client": [
@@ -70,7 +70,7 @@
               "client_id": "390796750653-gotrkdml62ffp5qhj33d768gvbhat5pt.apps.googleusercontent.com",
               "client_type": 2,
               "ios_info": {
-                "bundle_id": "com.bayain.LikeUser"
+                "bundle_id": "com.bayain.TaraagoDriver"
               }
             }
           ]

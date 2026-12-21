@@ -74,7 +74,7 @@ class SignUpScreen extends StatelessWidget {
                   ),
                 
                   const SizedBox(height: Dimensions.paddingSizeDefault),
-                
+                /*
                   Container(
                     margin: EdgeInsets.symmetric(horizontal: Dimensions.paddingSizeLarge),
                     decoration: BoxDecoration(
@@ -103,7 +103,7 @@ class SignUpScreen extends StatelessWidget {
                         )),
                       ),
                     ),
-                  ),
+                  ), */
                 ])),
               ),
 

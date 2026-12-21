@@ -21,7 +21,7 @@ class TextFieldWidget extends StatefulWidget {
   final int maxLines;
   final TextCapitalization capitalization;
   final double borderRadius;
-  final String? prefixIcon;
+  final IconData? prefixIcon;
   final bool showBorder;
   final String? countryDialCode;
   final double prefixHeight;
@@ -45,7 +45,7 @@ class TextFieldWidget extends StatefulWidget {
         this.capitalization = TextCapitalization.none,
         this.isPassword = false,
         this.isAmount = false,
-        this.borderRadius=10,
+        this.borderRadius=28,
         this.showBorder = false,
         this.prefixHeight = 50,
         this.countryDialCode,
@@ -116,9 +116,8 @@ class _TextFieldWidgetState extends State<TextFieldWidget> {
         Container(
           margin: EdgeInsets.only(right: Get.find<LocalizationController>().isLtr?10:0, left: Get.find<LocalizationController>().isLtr? 0 : 10),
           width: widget.prefixHeight,
-          padding: const EdgeInsets.all(1),
+          padding:  EdgeInsets.all(1),
           decoration: BoxDecoration(
-            color: Color(0xFFE0E0E0),
             borderRadius: BorderRadius.only(
               topRight: Get.find<LocalizationController>().isLtr?  const Radius.circular(0):Radius.circular(widget.borderRadius),
               bottomRight: Get.find<LocalizationController>().isLtr?  const Radius.circular(0):Radius.circular(widget.borderRadius),
@@ -126,13 +125,12 @@ class _TextFieldWidgetState extends State<TextFieldWidget> {
               bottomLeft: Get.find<LocalizationController>().isLtr? Radius.circular(widget.borderRadius):const Radius.circular(0),
             ),
           ),
-          child: Center(child: Image.asset(widget.prefixIcon!, height: 20, width: 20)),):
+          child: Center(child: Icon(widget.prefixIcon!, size: 20,color: Theme.of(context).primaryColor,)),):
         SizedBox(width: widget.showCountryCode? 125 : 80,
           child: Row(
             children: [
               Container(width: 70,height: 50,
                 decoration: BoxDecoration(
-                  color:  Color(0xFFE0E0E0),
                   borderRadius: BorderRadius.only(
                     topRight: Get.find<LocalizationController>().isLtr?  const Radius.circular(0):Radius.circular(widget.borderRadius),
                     bottomRight: Get.find<LocalizationController>().isLtr?  const Radius.circular(0):Radius.circular(widget.borderRadius),

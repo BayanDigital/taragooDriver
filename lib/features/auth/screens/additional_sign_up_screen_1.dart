@@ -48,7 +48,7 @@ class AdditionalSignUpScreen1 extends StatelessWidget {
                           hintText: 'first_name'.tr,
                           capitalization: TextCapitalization.words,
                           inputType: TextInputType.name,
-                          prefixIcon: Images.person,
+                          prefixIcon: Icons.person_3_outlined,
                           controller: authController.fNameController,
                           focusNode: authController.fNameNode,
                           nextFocus: authController.lNameNode,
@@ -63,7 +63,7 @@ class AdditionalSignUpScreen1 extends StatelessWidget {
                           hintText: 'last_name'.tr,
                           capitalization: TextCapitalization.words,
                           inputType: TextInputType.name,
-                          prefixIcon: Images.person,
+                          prefixIcon:Icons.person,
                           controller: authController.lNameController,
                           focusNode: authController.lNameNode,
                           nextFocus: authController.phoneNode,
@@ -92,7 +92,7 @@ class AdditionalSignUpScreen1 extends StatelessWidget {
                         TextFieldWidget(
                           hintText: 'password_hint'.tr,
                           inputType: TextInputType.text,
-                          prefixIcon: Images.lock,
+                          prefixIcon: Icons.lock,
                           isPassword: true,
                           controller: authController.passwordController,
                           focusNode: authController.passwordNode,
@@ -105,7 +105,7 @@ class AdditionalSignUpScreen1 extends StatelessWidget {
                         TextFieldWidget(
                           hintText: 'enter_confirm_password'.tr,
                           inputType: TextInputType.text,
-                          prefixIcon: Images.lock,
+                          prefixIcon: Icons.lock,
                           controller: authController.confirmPasswordController,
                           focusNode: authController.confirmPasswordNode,
                           nextFocus: authController.referralNode,
@@ -119,7 +119,7 @@ class AdditionalSignUpScreen1 extends StatelessWidget {
                             hintText: 'referral_code'.tr,
                             capitalization: TextCapitalization.words,
                             inputType: TextInputType.text,
-                            prefixIcon: Images.referralIcon1,
+                            prefixIcon: Icons.qr_code_scanner_rounded,
                             controller: authController.referralCodeController,
                             focusNode: authController.referralNode,
                             inputAction: TextInputAction.done,
@@ -133,9 +133,10 @@ class AdditionalSignUpScreen1 extends StatelessWidget {
                     ButtonWidget(
 
                       margin: EdgeInsets.symmetric(horizontal: Dimensions.paddingSizeDefault),
-                      radius: 10,
+
                       buttonText: 'next'.tr,
                       onPressed: (){
+                        debugPrint('NEXT BUTTON PRESSED');
                         String fName = authController.fNameController.text;
                         String lName = authController.lNameController.text;
                         String phone = authController.phoneController.text.trim();
@@ -166,9 +167,15 @@ class AdditionalSignUpScreen1 extends StatelessWidget {
                         }else if(password != confirmPassword){
                           showCustomSnackBar('password_is_mismatch'.tr);
                           FocusScope.of(context).requestFocus(authController.confirmPasswordNode);
-                        }else{
-                          Get.to(()=> const AdditionalSignUpScreen2());
+                        }else {
+                          debugPrint('ALL VALIDATIONS PASSED');
+                          debugPrint('BEFORE NAVIGATION');
 
+                          Get.to(() => const AdditionalSignUpScreen2())?.then((value) {
+                            debugPrint('SCREEN 2 CLOSED');
+                          });
+
+                          debugPrint('AFTER NAVIGATION');
                         }
 
                         },
