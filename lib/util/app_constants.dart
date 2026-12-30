@@ -4,7 +4,7 @@ import 'package:ride_sharing_user_app/util/images.dart';
 
 class AppConstants {
   static const String appName = 'Taragoo Driver';
-  static const String baseUrl = 'https://tarago.sa';
+  static const String baseUrl = 'https://taraago.mazaad.live';
   static const double appVersion = 2.4;   /// Flutter SDK 3.29.2
   static const String configUri = '/api/driver/configuration';
   static const String registration = '/api/driver/auth/registration';
