@@ -71,7 +71,7 @@ class DriverHeaderInfoWidget extends StatelessWidget {
 
   Future<void> _openMaps(double lat, double long) async {
     final googleMapsUrl = Uri.parse(
-        'google.navigation:q=$lat,$long&key=${AppConstants.polylineMapKey}');
+        'google.navigation:q=$lat,$long');
     final appleMapsUrl = Uri.parse('http://maps.apple.com/?daddr=$lat,$long');
 
     if (await canLaunchUrl(googleMapsUrl)) {
